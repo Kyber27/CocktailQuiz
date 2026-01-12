@@ -1,0 +1,165 @@
+# French translations for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR SHUN, 2025.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION FINAL \n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-11-17 22:52+0100\n"
+"PO-Revision-Date: 2025-11-17 23:20+0100\n"
+"Last-Translator: Automatic <noreply@example.com>\n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+msgid "Erreur :"
+msgstr "Error:"
+
+msgid "Cocktail"
+msgstr "Cocktail"
+
+msgid "Temps restant"
+msgstr "Time remaining"
+
+msgid "Catégorie"
+msgstr "Category"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Ingrédient :"
+msgstr "Ingredient:"
+
+msgid "Valider"
+msgstr "Validate"
+
+msgid "Ingrédient"
+msgstr "Ingredient"
+
+msgid "Correct?"
+msgstr "Correct?"
+
+msgid "Vrai"
+msgstr "True"
+
+msgid "Faux"
+msgstr "False"
+
+msgid "Cocktail suivant"
+msgstr "Next cocktail"
+
+msgid "Mode Facile - Cocktail"
+msgstr "Easy Mode - Cocktail"
+
+msgid "Ingrédients"
+msgstr "Ingredients"
+
+msgid "Devinez l'ingrédient :"
+msgstr "Guess the ingredient:"
+
+msgid "Vos tentatives"
+msgstr "Your attempts"
+
+msgid "Bienvenue !"
+msgstr "Welcome!"
+
+msgid "Découvrez si vous êtes un véritable expert en cocktails"
+msgstr "Find out if you're a real cocktail expert"
+
+msgid "Comment jouer ?"
+msgstr "How to play?"
+
+msgid "Un cocktail aléatoire sera affiché au début de la partie."
+msgstr "A random cocktail will appear at the start of the game."
+
+msgid "Proposez les ingrédients un par un."
+msgstr "Guess the ingredients one by one."
+
+msgid "À chaque proposition, le jeu vous dira 'vrai' ou 'faux'."
+msgstr "For each guess, the game will say 'true' or 'false'."
+
+msgid ""
+"Quand vous trouvez tous les ingrédients, saisissez votre nom pour "
+"enregistrer votre score !"
+msgstr ""
+"When you've found all the ingredients, enter your name to save your score!"
+
+msgid "Choisissez votre mode"
+msgstr "Choose your mode"
+
+msgid "Mode facile"
+msgstr "Easy mode"
+
+msgid "Mode normal"
+msgstr "Normal mode"
+
+msgid "Voir les classements"
+msgstr "View leaderboards"
+
+msgid "Classement Mode Normal"
+msgstr "Normal Mode Ranking"
+
+msgid "Classement Mode Facile"
+msgstr "Easy Mode Ranking"
+
+msgid "Partie terminée"
+msgstr "Game finished"
+
+msgid "Votre nom"
+msgstr "Your name"
+
+msgid "Classement des joueurs - Mode"
+msgstr "Players ranking - Mode"
+
+msgid "Facile"
+msgstr "Easy"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Mode Normal"
+msgstr "Normal Mode"
+
+msgid "Mode Facile"
+msgstr "Easy Mode"
+
+msgid "Position"
+msgstr "Rank"
+
+msgid "Nom"
+msgstr "Name"
+
+msgid "Ingrédients trouvés"
+msgstr "Ingredients found"
+
+msgid "Temps (s)"
+msgstr "Time (s)"
+
+msgid "Retour à l'accueil"
+msgstr "Back to home"
+
+msgid "Rejouer (Mode Facile)"
+msgstr "Play again (Easy Mode)"
+
+msgid "Rejouer (Mode Normal)"
+msgstr "Play again (Normal Mode)"
+
+msgid "Trouve le Cocktail"
+msgstr "Find the Cocktail"
+
+msgid "Un jeu de devinettes"
+msgstr "A guessing game"
+
+msgid "Fait avec l'api"
+msgstr "Made with the API"
+
+msgid "Accueil"
+msgstr "Home"
+
+msgid "Jouer"
+msgstr "Play"

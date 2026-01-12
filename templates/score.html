@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <title>Classement des joueurs</title>
+</head>
+<body>
+    {% include 'components/header.html' %}
+
+    {% if game_end %}
+    <section class="section">
+        <div class="container">
+            <h2 class="title has-text-centered">🎉 {{ _("Partie terminée")}} !</h2>
+            <form class="is-display-flex is-gap-3 is-justify-content-center" action="{% if mode == 'easy' %}/scoreboard-easy{% else %}/scoreboard{% endif %}" method="GET">
+                <label class="is-size-4" for="name">{{ _("Votre nom")}} :</label>
+                <input class="input" type="text" id="name" name="name" autofocus required>
+                <input class="button is-primary" type="submit" value="Enregistrer">
+            </form>
+        </div>
+    </section>
+    {% endif %}
+
+    <section class="section">
+        <div class="container">
+            <h1 class="title has-text-centered has-text-primary">
+                🏆 {{ _("Classement des joueurs - Mode")}} {% if mode == 'easy' %}{{ _("Facile")}}{% else %}{{ _("Normal")}}{% endif %}
+            </h1>
+
+            <div class="tabs is-centered">
+                <ul>
+                    <li class="{% if mode != 'easy' %}is-active{% endif %}">
+                        <a href="/scoreboard">{{ _("Mode Normal")}}</a>
+                    </li>
+                    <li class="{% if mode == 'easy' %}is-active{% endif %}">
+                        <a href="/scoreboard-easy">{{ _("Mode Facile")}}</a>
+                    </li>
+                </ul>
+            </div>
+
+            <table class="table is-striped is-fullwidth">
+                <thead>
+                    <tr>
+                        <th>{{ _("Position")}}</th>
+                        <th>{{ _("Nom")}}</th>
+                        <th>{{ _("Cocktail")}}</th>
+                        <th>{{ _("Ingrédients trouvés")}}</th>
+                        <th>{{ _("Temps (s)")}}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                {% for score in scores %}
+                    <tr>
+                        <td>{{ score[0] }}</td>
+                        <td>{{ score[1] }}</td>
+                        <td>{{ score[2] }}</td>
+                        <td>{{ score[3] }}/{{ score[4] }} ({{ (score[6]*100)|round(0) }}%)</td>
+                        <td>{{ score[5]|round(1) }}s</td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+
+            <div class="has-text-centered mt-4">
+                <a href="/" class="button is-link">{{ _("Retour à l'accueil")}}</a>
+                {% if mode == 'easy' %}
+                    <a href="/game-easy" class="button is-primary">{{ _("Rejouer (Mode Facile)")}}</a>
+                {% else %}
+                    <a href="/game" class="button is-primary">{{ _("Rejouer (Mode Normal)")}}</a>
+                {% endif %}
+            </div>
+        </div>
+    </section>
+
+    {% include 'components/footer.html' %}
+</body>
+</html>

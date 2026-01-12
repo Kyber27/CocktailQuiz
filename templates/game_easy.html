@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <title>Trouve le cocktail - Mode Facile</title>
+</head>
+<body>
+{% include 'components/header.html' %}
+<h1 class="title content has-text-centered mt-3 mb-4">{{ _("Mode Facile - Cocktail") }} : {{ cocktail.strDrink }}</h1>
+<h2 class="has-text-centered">{{ _("Temps restant") }} : <span id="timer"></span></h2>
+
+<div class="is-display-flex is-justify-content-center is-gap-2 mb-4">
+    <img src="{{ cocktail.strDrinkThumb }}" alt="image du cocktail" width="300">
+    <div class="is-size-4">
+        <p>{{ _("Catégorie") }} : {{ cocktail.strCategory }}</p>
+        <p>{{ _("Type") }} : {{ cocktail.strAlcoholic }}</p>
+    </div>
+</div>
+
+<section class="section container">
+    <h2 class="title has-text-centered">{{ _("Ingrédients") }} :</h2>
+    <div class="columns is-multiline is-centered">
+        {% for ingredient in ingredients %}
+    <div class="column is-2">
+        <figure class="image">
+            <img src="{{ ingredient.image }}" alt="{{ ingredient.name }}"
+                 onerror="this.src='https://via.placeholder.com/100?text=?'">
+        </figure>
+    </div>
+
+        {% endfor %}
+    </div>
+</section>
+
+<section class="section container is-max-tablet">
+    <div class="container has-text-centered is-display-flex is-gap-2 is-flex-direction-column">
+        <form class="is-display-flex is-gap-3" action="/game-easy" method="GET">
+            <label class="is-size-4" for="ingr">{{ _("Devinez l'ingrédient :") }} :</label>
+            <input class="input" type="text" id="ingr" name="ingr" autofocus>
+            <input class="button is-primary" type="submit" value="Valider">
+        </form>
+        <div id="suggestions" class="box p-0 has-text-white has-background-black-ter" style="max-width: 300px; margin: 0 auto; position: relative;"></div>
+        {% if guesses %}
+            <h2 class="is-size-5">{{ _("Vos tentatives")}} :</h2>
+            <table class="table">
+                <tr>
+                    <th>{{ _("Ingrédient") }}</th>
+                    <th>{{ _("Correct?") }}</th>
+                </tr>
+                {% for g in guesses %}
+                    <tr>
+                        <td>{{ g.ingredient }}</td>
+                        <td>
+                            {% if g.result %}
+                                {{ _("Vrai") }} ✔
+                            {% else %}
+                                {{ _("Faux") }} ✗
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% endfor %}
+            </table>
+        {% endif %}
+
+        <form action="/next-easy" method="get">
+            <button class="button is-warning" type="submit">{{ _("Cocktail suivant") }}</button>
+        </form>
+    </div>
+</section>
+
+<script>
+// Timer
+let remaining = {{ remaining_seconds }};
+
+function updateTimer() {
+    if (remaining <= 0) {
+        document.getElementById("timer").innerText = "00:00";
+        window.location.href = "/scoreboard-easy";
+    return;
+}
+    remaining--;
+    const minutes = String(Math.floor(remaining / 60)).padStart(2, "0");
+    const seconds = String(remaining % 60).padStart(2, "0");
+    document.getElementById("timer").innerText = minutes + ":" + seconds;
+    setTimeout(updateTimer, 1000);
+}
+updateTimer();
+
+// Autocomplétion via API Flask
+const input = document.getElementById("ingr");
+const box = document.getElementById("suggestions");
+let selectedIndex = -1;
+
+input.addEventListener("input", async () => {
+    const text = input.value;
+    selectedIndex = -1;
+
+    if (text.length < 2) {
+        box.innerHTML = "";
+        return;
+    }
+
+    try {
+        const res = await fetch(`/api/suggestions?q=${encodeURIComponent(text)}`);
+        const results = await res.json();
+
+        box.innerHTML = results
+            .map((item, index) =>
+                `<div class="p-2 suggestion" style="cursor:pointer; border-bottom:1px solid #ddd;" data-index="${index}">${item}</div>`
+            ).join("");
+
+        document.querySelectorAll(".suggestion").forEach(s => {
+            s.addEventListener("click", () => {
+                input.value = s.textContent.trim();
+                box.innerHTML = "";
+            });
+        });
+    } catch (error) {
+        console.error("Erreur autocomplétion:", error);
+    }
+});
+
+// Navigation clavier
+input.addEventListener("keydown", (e) => {
+    const items = box.querySelectorAll(".suggestion");
+    if (!items.length) return;
+
+    if (e.key === "ArrowDown") {
+        e.preventDefault();
+        selectedIndex = (selectedIndex + 1) % items.length;
+        highlight(items);
+    } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        selectedIndex = (selectedIndex - 1 + items.length) % items.length;
+        highlight(items);
+    } else if (e.key === "Enter") {
+        if (selectedIndex >= 0) {
+            input.value = items[selectedIndex].textContent.trim();
+            box.innerHTML = "";
+            selectedIndex = -1;
+        }
+    }
+});
+
+function highlight(items) {
+    items.forEach((item, i) => {
+        if (i === selectedIndex) {
+            item.classList.add("has-background-primary", "has-text-white");
+        } else {
+            item.classList.remove("has-background-primary", "has-text-white");
+        }
+    });
+}
+</script>
+
+{% include 'components/footer.html' %}
+</body>
+</html>

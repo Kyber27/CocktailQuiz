@@ -1,0 +1,515 @@
+# Translations template for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-11-17 23:01+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: app.py:393
+msgid "Erreur :"
+msgstr ""
+
+#: templates/game.html:10 templates/score.html:46
+msgid "Cocktail"
+msgstr ""
+
+#: templates/game.html:11 templates/game_easy.html:11
+msgid "Temps restant"
+msgstr ""
+
+#: templates/game.html:15 templates/game_easy.html:16
+msgid "Catégorie"
+msgstr ""
+
+#: templates/game.html:16 templates/game_easy.html:17
+msgid "Type"
+msgstr ""
+
+#: templates/game.html:22
+msgid "Ingrédient :"
+msgstr ""
+
+#: templates/game.html:24
+msgid "Valider"
+msgstr ""
+
+#: templates/game.html:31 templates/game_easy.html:48
+msgid "Ingrédient"
+msgstr ""
+
+#: templates/game.html:32 templates/game_easy.html:49
+msgid "Correct?"
+msgstr ""
+
+#: templates/game.html:39 templates/game_easy.html:56
+msgid "Vrai"
+msgstr ""
+
+#: templates/game.html:41 templates/game_easy.html:58
+msgid "Faux"
+msgstr ""
+
+#: templates/game.html:49 templates/game_easy.html:67
+msgid "Cocktail suivant"
+msgstr ""
+
+#: templates/game_easy.html:10
+msgid "Mode Facile - Cocktail"
+msgstr ""
+
+#: templates/game_easy.html:22
+msgid "Ingrédients"
+msgstr ""
+
+#: templates/game_easy.html:39
+msgid "Devinez l'ingrédient :"
+msgstr ""
+
+#: templates/game_easy.html:45
+msgid "Vos tentatives"
+msgstr ""
+
+#: templates/index.html:14
+msgid "Bienvenue !"
+msgstr ""
+
+#: templates/index.html:16
+msgid "Découvrez si vous êtes un véritable expert en cocktails"
+msgstr ""
+
+#: templates/index.html:20
+msgid "Comment jouer ?"
+msgstr ""
+
+#: templates/index.html:24
+msgid "Un cocktail aléatoire sera affiché au début de la partie."
+msgstr ""
+
+#: templates/index.html:25
+msgid "Proposez les ingrédients un par un."
+msgstr ""
+
+#: templates/index.html:26
+msgid "À chaque proposition, le jeu vous dira 'vrai' ou 'faux'."
+msgstr ""
+
+#: templates/index.html:27
+msgid ""
+"Quand vous trouvez tous les ingrédients, saisissez votre nom pour "
+"enregistrer votre score !"
+msgstr ""
+
+#: templates/index.html:32
+msgid "Choisissez votre mode"
+msgstr ""
+
+#: templates/index.html:38
+msgid "Mode facile"
+msgstr ""
+
+#: templates/index.html:44
+msgid "Mode normal"
+msgstr ""
+
+#: templates/index.html:48
+msgid "Voir les classements"
+msgstr ""
+
+#: templates/index.html:51
+msgid "Classement Mode Normal"
+msgstr ""
+
+#: templates/index.html:54
+msgid "Classement Mode Facile"
+msgstr ""
+
+#: templates/score.html:14
+msgid "Partie terminée"
+msgstr ""
+
+#: templates/score.html:16
+msgid "Votre nom"
+msgstr ""
+
+#: templates/score.html:27
+msgid "Classement des joueurs - Mode"
+msgstr ""
+
+#: templates/score.html:27
+msgid "Facile"
+msgstr ""
+
+#: templates/score.html:27
+msgid "Normal"
+msgstr ""
+
+#: templates/score.html:33
+msgid "Mode Normal"
+msgstr ""
+
+#: templates/score.html:36
+msgid "Mode Facile"
+msgstr ""
+
+#: templates/score.html:44
+msgid "Position"
+msgstr ""
+
+#: templates/score.html:45
+msgid "Nom"
+msgstr ""
+
+#: templates/score.html:47
+msgid "Ingrédients trouvés"
+msgstr ""
+
+#: templates/score.html:48
+msgid "Temps (s)"
+msgstr ""
+
+#: templates/score.html:65
+msgid "Retour à l'accueil"
+msgstr ""
+
+#: templates/score.html:67
+msgid "Rejouer (Mode Facile)"
+msgstr ""
+
+#: templates/score.html:69
+msgid "Rejouer (Mode Normal)"
+msgstr ""
+
+#: templates/components/footer.html:4
+msgid "Trouve le Cocktail"
+msgstr ""
+
+#: templates/components/footer.html:4
+msgid "Un jeu de devinettes"
+msgstr ""
+
+#: templates/components/footer.html:7
+msgid "Fait avec l'api"
+msgstr ""
+
+#: templates/components/header.html:83
+msgid "Accueil"
+msgstr ""
+
+#: templates/components/header.html:84
+msgid "Jouer"
+msgstr ""
+
+#: venv/Lib/site-packages/click/_termui_impl.py:608
+#, python-brace-format
+msgid "{editor}: Editing failed"
+msgstr ""
+
+#: venv/Lib/site-packages/click/_termui_impl.py:612
+#, python-brace-format
+msgid "{editor}: Editing failed: {e}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:1104
+#: venv/Lib/site-packages/click/core.py:1141
+#, python-brace-format
+msgid "{text} {deprecated_message}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:1160
+msgid "Options"
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:1222
+#, python-brace-format
+msgid "Got unexpected extra argument ({args})"
+msgid_plural "Got unexpected extra arguments ({args})"
+msgstr[0] ""
+msgstr[1] ""
+
+#: venv/Lib/site-packages/click/core.py:1241
+#, python-brace-format
+msgid "DeprecationWarning: The command {name!r} is deprecated.{extra_message}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:1425
+msgid "Aborted!"
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:1799
+msgid "Commands"
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:1830
+msgid "Missing command."
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:1908
+#, python-brace-format
+msgid "No such command {name!r}."
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:2332
+msgid "Value must be an iterable."
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:2355
+#, python-brace-format
+msgid "Takes {nargs} values but 1 was given."
+msgid_plural "Takes {nargs} values but {len} were given."
+msgstr[0] ""
+msgstr[1] ""
+
+#: venv/Lib/site-packages/click/core.py:2505
+#, python-brace-format
+msgid ""
+"DeprecationWarning: The {param_type} {name!r} is "
+"deprecated.{extra_message}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:2956
+#, python-brace-format
+msgid "env var: {var}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:2959
+#, python-brace-format
+msgid "default: {default}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:2963
+msgid "required"
+msgstr ""
+
+#: venv/Lib/site-packages/click/core.py:3023
+msgid "(dynamic)"
+msgstr ""
+
+#: venv/Lib/site-packages/click/decorators.py:465
+#, python-format
+msgid "%(prog)s, version %(version)s"
+msgstr ""
+
+#: venv/Lib/site-packages/click/decorators.py:522
+msgid "Show the version and exit."
+msgstr ""
+
+#: venv/Lib/site-packages/click/decorators.py:548
+msgid "Show this message and exit."
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:50
+#: venv/Lib/site-packages/click/exceptions.py:89
+#, python-brace-format
+msgid "Error: {message}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:81
+#, python-brace-format
+msgid "Try '{command} {option}' for help."
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:130
+#, python-brace-format
+msgid "Invalid value: {message}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:132
+#, python-brace-format
+msgid "Invalid value for {param_hint}: {message}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:190
+msgid "Missing argument"
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:192
+msgid "Missing option"
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:194
+msgid "Missing parameter"
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:196
+#, python-brace-format
+msgid "Missing {param_type}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:203
+#, python-brace-format
+msgid "Missing parameter: {param_name}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:223
+#, python-brace-format
+msgid "No such option: {name}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:235
+#, python-brace-format
+msgid "Did you mean {possibility}?"
+msgid_plural "(Possible options: {possibilities})"
+msgstr[0] ""
+msgstr[1] ""
+
+#: venv/Lib/site-packages/click/exceptions.py:282
+msgid "unknown error"
+msgstr ""
+
+#: venv/Lib/site-packages/click/exceptions.py:289
+#, python-brace-format
+msgid "Could not open file {filename!r}: {message}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/parser.py:199
+#, python-brace-format
+msgid "Argument {name!r} takes {nargs} values."
+msgstr ""
+
+#: venv/Lib/site-packages/click/parser.py:381
+#, python-brace-format
+msgid "Option {name!r} does not take a value."
+msgstr ""
+
+#: venv/Lib/site-packages/click/parser.py:444
+#, python-brace-format
+msgid "Option {name!r} requires an argument."
+msgid_plural "Option {name!r} requires {nargs} arguments."
+msgstr[0] ""
+msgstr[1] ""
+
+#: venv/Lib/site-packages/click/shell_completion.py:332
+msgid "Shell completion is not supported for Bash versions older than 4.4."
+msgstr ""
+
+#: venv/Lib/site-packages/click/shell_completion.py:339
+msgid "Couldn't detect Bash version, shell completion is not supported."
+msgstr ""
+
+#: venv/Lib/site-packages/click/termui.py:162
+msgid "Repeat for confirmation"
+msgstr ""
+
+#: venv/Lib/site-packages/click/termui.py:178
+msgid "Error: The value you entered was invalid."
+msgstr ""
+
+#: venv/Lib/site-packages/click/termui.py:180
+#, python-brace-format
+msgid "Error: {e.message}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/termui.py:191
+msgid "Error: The two entered values do not match."
+msgstr ""
+
+#: venv/Lib/site-packages/click/termui.py:247
+msgid "Error: invalid input"
+msgstr ""
+
+#: venv/Lib/site-packages/click/termui.py:866
+msgid "Press any key to continue..."
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:332
+#, python-brace-format
+msgid ""
+"Choose from:\n"
+"\t{choices}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:369
+#, python-brace-format
+msgid "{value!r} is not {choice}."
+msgid_plural "{value!r} is not one of {choices}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: venv/Lib/site-packages/click/types.py:460
+#, python-brace-format
+msgid "{value!r} does not match the format {format}."
+msgid_plural "{value!r} does not match the formats {formats}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: venv/Lib/site-packages/click/types.py:482
+#, python-brace-format
+msgid "{value!r} is not a valid {number_type}."
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:538
+#, python-brace-format
+msgid "{value} is not in the range {range}."
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:719
+#, python-brace-format
+msgid "{value!r} is not a valid boolean. Recognized values: {states}"
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:747
+#, python-brace-format
+msgid "{value!r} is not a valid UUID."
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:937
+msgid "file"
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:939
+msgid "directory"
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:941
+msgid "path"
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:988
+#, python-brace-format
+msgid "{name} {filename!r} does not exist."
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:997
+#, python-brace-format
+msgid "{name} {filename!r} is a file."
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:1005
+#, python-brace-format
+msgid "{name} {filename!r} is a directory."
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:1014
+#, python-brace-format
+msgid "{name} {filename!r} is not readable."
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:1023
+#, python-brace-format
+msgid "{name} {filename!r} is not writable."
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:1032
+#, python-brace-format
+msgid "{name} {filename!r} is not executable."
+msgstr ""
+
+#: venv/Lib/site-packages/click/types.py:1099
+#, python-brace-format
+msgid "{len_type} values are required, but {len_value} was given."
+msgid_plural "{len_type} values are required, but {len_value} were given."
+msgstr[0] ""
+msgstr[1] ""
+

@@ -1,0 +1,104 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  header {
+    color: white;
+    background-color: hsl(221, 14%, 11%);
+    padding: 1rem 2rem;
+    position: relative;
+    z-index: 10;
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+  }
+
+  .site-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  /* --- Burger icon --- */
+  .burger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    cursor: pointer;
+    gap: 5px;
+  }
+
+  .burger span {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+  }
+
+  /* --- Responsive --- */
+  @media (max-width: 780px) {
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      padding: 1rem 0;
+      z-index: 5;
+      background-color: transparent; /* Par défaut transparent */
+      transition: background-color 0.3s ease;
+    }
+
+    /* Quand le menu est ouvert */
+    .nav-links.active {
+      display: flex;
+      background-color: hsl(221, 14%, 11%);
+      backdrop-filter: blur(2px); /* petit effet visuel propre */
+    }
+
+    .burger {
+      display: flex;
+    }
+  }
+</style>
+
+<header>
+  <nav>
+    <a href="/" class="site-title">Cocktail Guesser</a>
+
+    <div class="nav-links" id="nav-links">
+      <a href="/">{{ _("Accueil") }}</a>
+      <a href="/game">{{ _("Jouer") }}</a>
+      <a href="/change_language/fr">FR</a>
+      <a href="/change_language/en">EN</a>
+    </div>
+
+    <div class="burger" id="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
+
+<script>
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('nav-links');
+
+  burger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>

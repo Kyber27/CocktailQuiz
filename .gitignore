@@ -1,0 +1,75 @@
+# --- Environnement Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# --- Environnements virtuels ---
+venv/
+.env/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+
+# --- Flask / Application ---
+instance/
+*.db
+*.sqlite3
+*.sqlite
+*.log
+
+# --- Fichiers temporaires ---
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# --- Tests ---
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+
+# --- IDEs ---
+# PyCharm
+.idea/
+# VSCode
+.vscode/
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# --- Déploiement ---
+*.pid
+*.seed
+*.pid.lock
+
+# --- Docker ---
+docker-compose.override.yml
+*.env.docker
+
+# --- Cache / Build ---
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# --- Node (si front intégré) ---
+node_modules/
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+
+# --- Autres fichiers sensibles ---
+*.pem
+*.key
+*.crt
+.DS_Store
+Thumbs.db

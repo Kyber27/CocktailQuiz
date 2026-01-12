@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <title>Trouve le cocktail - Accueil</title>
+</head>
+<body>
+    {% include 'components/header.html' %}
+
+    <section class="section">
+        <div class="container has-text-centered">
+
+            <h1 class="title is-1 has-text-primary">{{ _("Bienvenue !") }}</h1>
+            <p class="subtitle is-4 has-text-warning">
+                {{ _("Découvrez si vous êtes un véritable expert en cocktails") }}
+            </p>
+
+            <div style="max-width: 600px; margin: 2rem auto;">
+                <h2 class="title is-3 has-text-light">{{ _("Comment jouer ?") }}</h2>
+
+                <div class="content has-text-left">
+                    <ul>
+                        <li>{{ _("Un cocktail aléatoire sera affiché au début de la partie.") }}</li>
+                        <li>{{ _("Proposez les ingrédients un par un.") }}</li>
+                        <li>{{ _("À chaque proposition, le jeu vous dira 'vrai' ou 'faux'.") }}</li>
+                        <li>{{ _("Quand vous trouvez tous les ingrédients, saisissez votre nom pour enregistrer votre score !") }}</li>
+                    </ul>
+                </div>
+
+                <div class="has-text-centered mt-5">
+                    <h3 class="title is-4">{{ _("Choisissez votre mode")}} :</h3>
+                    <div style="display: flex; gap: 1rem; justify-content: center; margin-bottom: 2rem;">
+                        <a href="/game-easy" class="button is-warning is-large">
+                            <span class="icon">
+                                <i>😊</i>
+                            </span>
+                            <span>{{ _("Mode facile")}}</span>
+                        </a>
+                        <a href="/game" class="button is-primary is-large">
+                            <span class="icon">
+                                <i>🔥</i>
+                            </span>
+                            <span>{{ _("Mode normal")}}</span>
+                        </a>
+                    </div>
+
+                    <h3 class="title is-5 mt-6">{{ _("Voir les classements")}} :</h3>
+                    <div style="display: flex; gap: 1rem; justify-content: center;">
+                        <a href="/scoreboard-easy" class="button is-info">
+                            🏆 {{ _("Classement Mode Facile")}}
+                        </a>
+                        <a href="/scoreboard" class="button is-info">
+                            🏆 {{ _("Classement Mode Normal")}}
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    {% include 'components/footer.html' %}
+</body>
+</html>
